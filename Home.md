@@ -11,7 +11,7 @@ We often find this small cabin with a machine inside it called an Automated Tell
 
 While ATM has become a familiar term, the usage of this machine is still a confusing task for many.
 
-![Image](ATMPicture_1.png)
+![Image](https://github.com/Manasi1920/Images.git/ATMPicture_1.png)
 
 **Follow these steps:**
 
@@ -48,4 +48,4 @@ After you collect the cash, you will get an option of whatever you want a printe
 If you want to undertake another transaction then select that option.
 Withdrawals from an ATM card debit amount from your existing bank account (either savings or current), so when you wish to withdraw, ensure that you have sufficient balance in the account.
 
-![Image](ATMPicture_2.png)
+![Image](https://github.com/Manasi1920/Images.git/ATMPicture_2.png)
