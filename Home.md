@@ -47,3 +47,5 @@ After you collect the cash, you will get an option of whatever you want a printe
 **Step 9: Another Transaction :**
 If you want to undertake another transaction then select that option.
 Withdrawals from an ATM card debit amount from your existing bank account (either savings or current), so when you wish to withdraw, ensure that you have sufficient balance in the account.
+
+![Image](ATMPicture_2.png)
