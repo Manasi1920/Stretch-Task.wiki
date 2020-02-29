@@ -11,7 +11,7 @@ We often find this small cabin with a machine inside it called an Automated Tell
 
 While ATM has become a familiar term, the usage of this machine is still a confusing task for many.
 
-![Image](https://github.com/Manasi1920/Images.git/ATMPicture_1.png)
+![ATM Picture1](https://github.com/Manasi1920/Images.git/ATMPicture_1.png)
 
 **Follow these steps:**
 
