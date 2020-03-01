@@ -6,6 +6,7 @@ Automated Teller Machine (ATM) provides you with the flexibility to withdraw mon
 1. You need to have an active bank account, which facilitates the bank to issue an ATM card for you.
 2. You have an active ATM card.
 3. You have an active PIN to use your ATM card to withdraw money.
+
 We often find this small cabin with a machine inside it called an Automated Teller Machine (ATM). The respective banks where we have our bank accounts provide us with an ATM cum debit card to withdraw cash easily from ATM.
 
 While ATM has become a familiar term, the usage of this machine is still a confusing task for many.
