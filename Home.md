@@ -10,8 +10,7 @@ The banks facilitates an ATM service at a few selected designated locations, whi
 3. You have an active PIN to use your ATM card to withdraw money.
 
 You can withdraw the money from an ATM by performing the following tasks. 
-
-![ATM_Screenshot](https://github.com/Manasi1920/Images/blob/master/ATM_Screenshot.png)
+![Figure 1: ATM Machine](https://github.com/Manasi1920/Images/blob/master/ATM_Screenshot.png)
 
 **Follow these steps:**
 
