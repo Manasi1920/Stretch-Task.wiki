@@ -34,6 +34,7 @@ In the above diagram, use the ATM Keypad to enter your 4 digit ATM Pin Number.
 
 **Step 5: Select the type of Transaction**
 The ATM Screen displays the different transaction option types such as Deposit, Transfer, Withdrawal of Money, Fast Cash Withdrawal, and so on.
+
 For cash withdrawal, select the _Fast Cash Withdrawal_ option by pressing the appropriate **Select** button.
 
 **Step 6: Select the Type of Account**
