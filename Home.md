@@ -1,6 +1,8 @@
 # How to Withdraw Money from ATM Machine?
 
-An Automated Teller Machine (ATM) encompasses a small cabin with a machine inside it, which facilitates you to withdraw money at your convenient time. The respective banks, where you have an active bank account(s), provides you with an ATM cum debit card. You can use the ATM card to withdraw cash from the ATM. The banks facilitates an ATM service at a few selected designated locations, which based on certain demographic and economic factors of that particular location.
+An Automated Teller Machine (ATM) encompasses a small cabin with a machine inside it, which facilitates you to withdraw money at your convenient time. The respective banks, where you have an active bank account(s), provides you with an ATM cum debit card. You can use the ATM card to withdraw cash from the ATM.
+
+The banks facilitates an ATM service at a few selected designated locations, which based on certain demographic and economic factors of that particular location.
 
 ## Prerequisites
 1. You need to have an active bank account, which facilitates the bank to issue an ATM card for you.
