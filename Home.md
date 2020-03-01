@@ -50,4 +50,5 @@ Now, collect the cash from the lower slot marked as **CASH** in _Figure 1: ATM M
 After you collect the cash, the **ATM** Screen prompts you with an option to print a receipt of the transaction. If you want a printed receipt, select _Yes_ by pressing the appropriate **Select** button. 
 
 Collect the printed receipt from the slot marked as **RECEIPT** in _Figure 1: ATM Machine_.
+
 You have successfully withdrawn the money from an ATM of your bank.
