@@ -48,4 +48,4 @@ After you collect the cash, you will get an option of whatever you want a printe
 If you want to undertake another transaction then select that option.
 Withdrawals from an ATM card debit amount from your existing bank account (either savings or current), so when you wish to withdraw, ensure that you have sufficient balance in the account.
 
-![Image](https://github.com/Manasi1920/Images.git/ATMPicture_2.png)
+![ATM Picture2](https://github.com/Manasi1920/Images.git/ATMPicture_2.png)
