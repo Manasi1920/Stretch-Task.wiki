@@ -15,39 +15,39 @@ You can withdraw the money from an ATM by performing the following tasks.
 **Follow these steps:**
 
 **Step 1: Insert ATM Card**
-Insert your ATM card in the ATM machine in the slot marked as Card in _Figure 1: ATM Machine_.
+Insert your ATM card in the ATM machine in the slot marked as **CARD** in _Figure 1: ATM Machine_.
 
 **Step 2: Select Language**
 Select the desired language from the language options that is displayed in the ATM Screen in _Figure 1: ATM Machine_.
 
 **Step 3: Select the Bank Account Type**
-The ATM Screen displays your existing bank account types, from where you want to withdraw the money, as follows: _Savings Account_ or _Current Account_. 
+The **ATM Screen** displays your existing bank account types, from where you want to withdraw the money, as follows: _Savings Account_ or _Current Account_. 
 Select your appropriate bank account type by pressing the appropriate **Select** button.
 
 **Step 4: Enter 4-Digit ATM Pin**
-In the above diagram, use the ATM Keypad to enter your 4 digit ATM Pin Number.
+In the above diagram, use the **ATM Keypad** to enter your 4 digit _ATM Pin_ Number.
 
-**Warning!** Do not ever share your ATM pin with anyone. Ensure that nobody is watching you, while you enter your ATM pin.
+**Warning!** Do not ever share your _ATM pin_ with anyone. Ensure that nobody is watching you, while you enter your _ATM pin_.
 
-**Caution!** Be careful while entering your ATM pin. Note that three consecutive entry of a wrong ATM pin leads to the blockage of your ATM card.
+**Caution!** Be careful while entering your _ATM pin_. Note that three consecutive entry of a wrong _ATM pin_ leads to the blockage of your ATM card.
 
 **Step 5: Select the type of Transaction**
-The ATM Screen displays the different transaction option types such as Deposit, Transfer, Withdrawal of Money, Fast Cash Withdrawal, and so on.
+The **ATM Screen** displays the different transaction option types such as Deposit, Transfer, Withdrawal of Money, Fast Cash Withdrawal, and so on.
 
 For cash withdrawal, select the _Fast Cash Withdrawal_ option by pressing the appropriate **Select** button.
 
 **Step 6: Select the Type of Account**
-After selecting the Fast Cash Withdrawal option, the ATM Screen displays different account types, select your account type.
+After selecting the Fast Cash Withdrawal option, the **ATM Screen** displays different account types, select your account type.
 
 **Step 7: Enter the withdrawal amount**
 Now, enter your withdrawal amount and press **Enter**.
 **Note:** Ensure that you do not enter a withdrawal amount which is more than your balance amount in your bank account.
 
 **Step 8: Collect the Cash**
-Now, collect the cash from the lower slot marked as **Cash** in _Figure 1: ATM Machine_.
+Now, collect the cash from the lower slot marked as **CASH** in _Figure 1: ATM Machine_.
 
 **Step 9: Take a printed receipt**
-After you collect the cash, the ATM Screen prompts you with an option to print a receipt of the transaction. If you want a printed receipt, select _Yes_ by pressing the appropriate **Select** button. 
+After you collect the cash, the **ATM** Screen prompts you with an option to print a receipt of the transaction. If you want a printed receipt, select _Yes_ by pressing the appropriate **Select** button. 
 
-Collect the printed receipt from the slot marked as Receipt in _Figure 1: ATM Machine_.
+Collect the printed receipt from the slot marked as **RECEIPT** in _Figure 1: ATM Machine_.
 You have successfully withdrawn the money from an ATM of your bank.
