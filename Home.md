@@ -26,21 +26,23 @@ The ATM Screen displays your existing bank account types, from where you want to
 
 **Step 4: Enter 4-Digit ATM Pin**
 In the above diagram, use the ATM Keypad to enter your 4 digit ATM Pin Number.
+
 **Warning!** Do not ever share your ATM pin with anyone. Ensure that nobody is watching you, while you enter your ATM pin.
+
 **Caution!** Be careful while entering your ATM pin. Note that three consecutive entry of a wrong ATM pin leads to the blockage of your ATM card.
 
 **Step 5: Select the type of Transaction**
-The ATM Screen displays the different transaction option types such as Deposit, Transfer, Withdrawal of Money, Fast Cash Withdrawal, and so on. For cash withdrawal, select the Fast Cash Withdrawal option by pressing the appropriate Select button.
+The ATM Screen displays the different transaction option types such as Deposit, Transfer, Withdrawal of Money, Fast Cash Withdrawal, and so on. For cash withdrawal, select the Fast Cash Withdrawal option by pressing the appropriate **Select** button.
 
 **Step 6: Select the Type of Account**
 After selecting the Fast Cash Withdrawal option, the ATM Screen displays different account types, select your account type.
 
 **Step 7: Enter the withdrawal amount**
-Now, enter your withdrawal amount and press Enter.
+Now, enter your withdrawal amount and press **Enter**.
 Note: Ensure that you do not enter a withdrawal amount which is more than your balance amount in your bank account.
 
 **Step 8: Collect the Cash**
-Now, collect the cash from the lower slot marked as Cash in the above diagram.
+Now, collect the cash from the lower slot marked as **Cash** in the above diagram.
 
 **Step 9: Take a printed receipt**
 After you collect the cash, the ATM Screen prompts you with an option to print a receipt of the transaction. If you want a printed receipt, click Yes by pressing the appropriate Select button. Collect the printed receipt from the slot marked as Receipt in the above diagram.
