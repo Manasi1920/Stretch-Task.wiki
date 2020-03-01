@@ -11,7 +11,7 @@ The banks facilitates an ATM service at a few selected designated locations, whi
 
 You can withdraw the money from an ATM by performing the following tasks. 
 
-![ATM Picture1](https://github.com/Manasi1920/Images.git/ATMPicture_1.png)
+![ATM_Screenshot](https://github.com/Manasi1920/Images/blob/master/ATM_Screenshot.png)
 
 **Follow these steps:**
 
